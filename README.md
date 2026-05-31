@@ -1,0 +1,1 @@
+# global_quant_fund_v20
